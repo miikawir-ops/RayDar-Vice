@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "LLM Inference Costs Plummet: Intelligence Becomes Free",
-        "summary": "LLM inference prices have fallen by 9x to 900x, making advanced AI capabilities dramatically more accessible and affordable.",
-        "so_what": "This cost reduction democratizes access to powerful AI, enabling new applications and business models across all industries.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16",
     "items": [
       {
@@ -223,6 +208,21 @@
         "summary": "The cost of GPT-4 class AI inference has dropped by 9x-900x in a year, making advanced intelligence nearly free.",
         "so_what": "This dramatic cost reduction fundamentally reshapes AI economics, enabling widespread adoption and new business models across all application layers.",
         "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 8,
+        "title": "\"Intelligence is Free\": LLM inference costs plummet",
+        "summary": "GPT-4 class inference costs have fallen 9x-900x since early 2023, making advanced AI capabilities dramatically cheaper.",
+        "so_what": "This fundamental cost reduction unlocks new business models and widespread deployment for AI applications and agents.",
+        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
