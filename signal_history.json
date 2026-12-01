@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "AI Inference Costs Plummet: Intelligence is Becoming Free",
-        "summary": "AI inference costs for GPT-4 class capabilities have fallen 9x-900x, making advanced AI dramatically cheaper.",
-        "so_what": "This fundamental economic shift enables widespread AI adoption and new business models across the entire value chain.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-18",
     "items": [
       {
@@ -224,6 +209,21 @@
         "so_what": "This intensifies competition in the enterprise productivity suite market, driving further AI integration and innovation.",
         "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
         "source": "AI News & Artificial Intelligence | Tech"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "items": [
+      {
+        "chain_layer": "CLOUD",
+        "chain_tag": "cloud",
+        "score": 9,
+        "title": "LLM Inference Costs Plummet: Intelligence Becomes a Commodity",
+        "summary": "LLM inference costs have fallen by 9x-900x, fundamentally changing AI economics and enabling new agentic applications.",
+        "so_what": "This dramatic cost reduction shifts competitive dynamics in cloud compute and model deployment, making advanced AI widely accessible.",
+        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
   }
