@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "AI Inference Costs Plummet: Intelligence Becomes a Commodity",
-        "summary": "LLM inference prices have fallen 9x-900x, making GPT-4 class capabilities under $1 per million tokens.",
-        "so_what": "This dramatic cost reduction fundamentally reshapes AI economics, enabling new applications and business models.",
-        "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-        "source": "MIT Technology Review"
-      }
-    ]
-  },
-  {
     "date": "2026-11-21",
     "items": [
       {
@@ -274,6 +259,31 @@
         "summary": "Frontier agents successfully rewrite key contributions of published computer science papers better than authors.",
         "so_what": "Demonstrates autonomous R&D capabilities that will fundamentally disrupt enterprise software engineering.",
         "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 8,
+        "title": "FrontierCS 2: Agents Beat Published CS Papers",
+        "summary": "New benchmark shows AI agents can independently solve open-ended computer science tasks better than original human authors.",
+        "so_what": "Frontier labs are crossing from mere test-takers to autonomous contributors, accelerating R&D velocity.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "Adaptive Parallel Reasoning and Inference Cost Collapse",
+        "summary": "Inference costs have plummeted 9x to 900x while adaptive parallel reasoning allows models to dynamically coordinate threads.",
+        "so_what": "Cheap, self-orchestrating reasoning shifts enterprise focus from raw capability to autonomous agent architecture.",
+        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
