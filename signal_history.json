@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "AI Inference Costs Plummet: Intelligence Becomes Nearly Free",
-        "summary": "GPT-4 class inference costs have fallen 9x-900x, making advanced AI capabilities dramatically more accessible and affordable.",
-        "so_what": "This fundamental shift in compute economics unlocks new AI applications and intensifies competition across all value chain layers.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-22",
     "items": [
       {
@@ -283,6 +268,41 @@
         "title": "Adaptive Parallel Reasoning and Inference Cost Collapse",
         "summary": "Inference costs have plummeted 9x to 900x while adaptive parallel reasoning allows models to dynamically coordinate threads.",
         "so_what": "Cheap, self-orchestrating reasoning shifts enterprise focus from raw capability to autonomous agent architecture.",
+        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 8,
+        "title": "LLMs achieve superhuman progress in formal mathematics and theory",
+        "summary": "Frontier models now settle open problems in math and theoretical computer science where verification is reliable.",
+        "so_what": "Shifts model capabilities from pattern matching to genuine automated scientific discovery.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 benchmark tests AI agents on open computer science R&D",
+        "summary": "New benchmark evaluates agents by making them recreate deleted key contributions from published CS research papers.",
+        "so_what": "Raises the bar for developer tools and autonomous engineering agents in enterprise software.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Adaptive Parallel Reasoning for efficient inference scaling",
+        "summary": "Models now dynamically decompose subtasks and spawn concurrent reasoning threads based on the problem.",
+        "so_what": "Reduces inference bottlenecks and redefines how reasoning workloads are structured.",
         "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
