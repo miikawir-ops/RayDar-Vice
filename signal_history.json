@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "LLM Inference Costs Plummet: Intelligence is Free",
-        "summary": "GPT-4 class inference costs have fallen 9x-900x, making AI capabilities dramatically cheaper.",
-        "so_what": "Fundamentally alters AI economics, enabling new business models and accelerating enterprise AI adoption.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24",
     "items": [
       {
@@ -304,6 +289,31 @@
         "summary": "Reasoning models now autonomously decompose tasks, spawn concurrent threads, and coordinate execution.",
         "so_what": "Dramatically increases inference efficiency and unlocks complex autonomous agent workflows.",
         "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "FrontierCS 2 Benchmark tests agents on deleting papers and beating authors",
+        "summary": "FrontierCS 2 challenges agents to rewrite deleted paper code and beat the original authors' implementations.",
+        "so_what": "Validates autonomous AI capability in advanced software R&D, accelerating enterprise tech substitution.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "CUDA-to-MLX optimization bridges the gap to Apple Silicon",
+        "summary": "Translating CUDA kernel expertise to architecture-native MLX strategies for Apple Silicon hardware.",
+        "so_what": "Breaks NVIDIA's enterprise lock-in by making diverse hardware targets viable for serious ML workloads.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
