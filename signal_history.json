@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "AI inference costs plummet: \"Intelligence is Free\"",
-        "summary": "GPT-4 class inference costs have fallen 9x-900x in a year, enabling new applications and business models.",
-        "so_what": "This dramatic cost reduction democratizes advanced AI, shifting competitive dynamics across all layers, especially for application developers.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-25",
     "items": [
       {
@@ -314,6 +299,41 @@
         "summary": "Translating CUDA kernel expertise to architecture-native MLX strategies for Apple Silicon hardware.",
         "so_what": "Breaks NVIDIA's enterprise lock-in by making diverse hardware targets viable for serious ML workloads.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "FrontierCS 2: AI Agents Rewrite Papers Better Than Authors",
+        "summary": "FrontierCS 2 benchmark tests AI agents by deleting key paper contributions and requiring better code than human authors.",
+        "so_what": "Proves AI capability to independently conduct complex computer science R&D, accelerating model evolution loops.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
+        "summary": "New translation methods map decades of CUDA optimization directly to architecture-native MLX strategies on Apple hardware.",
+        "so_what": "Erodes NVIDIA's software moat by simplifying high-performance AI deployment across heterogeneous chip architectures.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "Niantic Spatial Unveils Vega for Real-World 3D Mapping",
+        "summary": "Niantic spinout Vega turns photos and sensor data into high-accuracy 3D world maps rapidly for machine navigation.",
+        "so_what": "Unlocks spatial intelligence infrastructure needed for advanced robotics and autonomous physical deployment at scale.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
