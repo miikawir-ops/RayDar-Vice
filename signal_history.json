@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "AI Inference Costs Plummet: Intelligence is Becoming Free",
-        "summary": "The cost of GPT-4 class AI inference has dropped by 9x to 900x in a year, making advanced AI capabilities nearly free.",
-        "so_what": "This dramatic cost reduction fundamentally reshapes AI economics, enabling new applications and intensifying competition across all value chain layers.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "CHIPS",
-        "chain_tag": "chips",
-        "score": 8,
-        "title": "From CUDA to MLX: K-Search Optimizes Apple Silicon",
-        "summary": "K-Search translates CUDA optimization expertise to Apple's MLX, enabling efficient AI workloads on diverse, non-NVIDIA hardware.",
-        "so_what": "This development fosters hardware diversity and reduces NVIDIA's CUDA lock-in, shifting competitive dynamics in CHIPS and TOOLS.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27",
     "items": []
   },
@@ -324,6 +299,41 @@
         "summary": "New translation maps allow decades of CUDA optimization knowledge to target architecture-native MLX strategies.",
         "so_what": "Reduces NVIDIA hardware lock-in by making high-performance ML optimization viable on Apple Silicon.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
+        "summary": "Translating CUDA optimization strategies to architecture-native MLX for Apple Silicon hardware.",
+        "so_what": "Breaks NVIDIA's monopoly on high-performance kernel tuning, empowering alternative local hardware.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Adaptive Parallel Reasoning for Efficient Inference Scaling",
+        "summary": "Models dynamically spawn and coordinate concurrent reasoning threads based on problem complexity.",
+        "so_what": "Reduces raw token waste while scaling cognitive depth, lowering enterprise cost-per-insight.",
+        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Intelligence is Free: Inference Pricing Collapse",
+        "summary": "GPT-4-class token costs have plummeted from $30 to under $0.10, driving a 9x to 900x deflation.",
+        "so_what": "Commoditizes base intelligence, shifting enterprise value capture entirely to proprietary data and workflows.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
