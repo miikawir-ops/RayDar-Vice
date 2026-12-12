@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "items": []
-  },
-  {
     "date": "2026-11-28",
     "items": [
       {
@@ -334,6 +330,41 @@
         "summary": "GPT-4-class token costs have plummeted from $30 to under $0.10, driving a 9x to 900x deflation.",
         "so_what": "Commoditizes base intelligence, shifting enterprise value capture entirely to proprietary data and workflows.",
         "url": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "items": [
+      {
+        "chain_layer": "CLOUD",
+        "chain_tag": "cloud",
+        "score": 8,
+        "title": "Inference Costs Plummet Below $0.10 Per Million Tokens",
+        "summary": "GPT-4-class inference costs have crashed from $30 to under $0.10 per million tokens across providers.",
+        "so_what": "Massive deflation in cloud inference pricing fundamentally alters unit economics for enterprise AI scaling.",
+        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "FrontierCS 2: Benchmarking Agents on Open-Ended CS Research",
+        "summary": "FrontierCS 2 tests agents by asking them to recreate deleted key contributions of published computer science papers.",
+        "so_what": "Shifts model evaluation toward autonomous R&D capabilities, raising the bar for foundational reasoning.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Kernel Expertise on Apple Silicon",
+        "summary": "Translating legacy CUDA optimization strategies into architecture-native MLX strategies for Apple Silicon.",
+        "so_what": "De-risks multi-vendor hardware deployments by bridging the CUDA optimization knowledge gap for alternative chips.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
