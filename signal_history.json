@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 8,
-        "title": "\"Intelligence is Free\": LLM inference costs plummet",
-        "summary": "GPT-4 class inference costs have fallen 9x-900x since early 2023, making advanced AI capabilities dramatically cheaper.",
-        "so_what": "This fundamental cost reduction unlocks new business models and widespread deployment for AI applications and agents.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-11-30",
     "items": [
       {
@@ -364,6 +349,21 @@
         "title": "From CUDA to MLX: How K-Search Brings Kernel Expertise to Apple Silicon",
         "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
         "so_what": "Reduces dependency on NVIDIA hardware monopolies by making local silicon genuinely viable for heavy workloads.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "items": [
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
+        "so_what": "Breaks NVIDIA's software monopoly by making specialized silicon viable for advanced AI workloads.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
