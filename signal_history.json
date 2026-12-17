@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "items": [
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 9,
-        "title": "LLM Inference Costs Plummet: Intelligence Becomes a Commodity",
-        "summary": "LLM inference costs have fallen by 9x-900x, fundamentally changing AI economics and enabling new agentic applications.",
-        "so_what": "This dramatic cost reduction shifts competitive dynamics in cloud compute and model deployment, making advanced AI widely accessible.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "items": [
       {
@@ -366,6 +351,41 @@
         "so_what": "Creates a high-value vertical data-extraction layer that transforms enterprise market research spending.",
         "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
         "source": "MIT Technology Review"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "chain_layer": "CHIPS",
+        "chain_tag": "chips",
+        "score": 7,
+        "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+        "summary": "Translating legacy CUDA optimization knowledge directly into architecture-native Apple MLX silicon strategies.",
+        "so_what": "Reduces NVIDIA's monopoly lock-in by making alternative enterprise silicon genuinely viable for heavy workloads.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "summary": "New rigorous benchmark tests agents by making them recreate and outperform deleted key research paper code.",
+        "so_what": "Shifts model evaluation from static tests to automated, verifiable engineering research capability.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+        "summary": "ABBEL framework replaces full interaction histories with graded belief states to manage agent context.",
+        "so_what": "Solves context window degradation for long-horizon enterprise workflows without infinite scaling costs.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+        "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
   }
