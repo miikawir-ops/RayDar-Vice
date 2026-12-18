@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "items": [
-      {
-        "chain_layer": "APPS",
-        "chain_tag": "apps",
-        "score": 8,
-        "title": "FrontierCS 2: Autonomous CS Research Agents",
-        "summary": "AI agents successfully rewrite missing core contributions from published computer science papers.",
-        "so_what": "Signals the arrival of autonomous R&D agents capable of replacing human software research.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Apple Silicon Optimization",
-        "summary": "Translating CUDA optimization directly to architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Decouples local developer workflows from Nvidia dependency on edge hardware.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Adaptive Parallel Reasoning for Inference",
-        "summary": "Models dynamically spawn and coordinate concurrent threads for complex task decomposition.",
-        "so_what": "Reduces inference latency and shifts frontier reasoning economics for agents.",
-        "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-04",
     "items": [
       {
@@ -385,6 +350,21 @@
         "summary": "ABBEL framework replaces full interaction histories with graded belief states to manage agent context.",
         "so_what": "Solves context window degradation for long-horizon enterprise workflows without infinite scaling costs.",
         "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
+        "summary": "Mapping CUDA optimization knowledge to architecture-native MLX strategies for Apple Silicon.",
+        "so_what": "Breaks NVIDIA's developer lock-in by enabling efficient multi-vendor hardware execution.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
