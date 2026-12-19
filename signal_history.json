@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Kernel Expertise Brought to Apple Silicon",
-        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Reduces total reliance on NVIDIA monopolies by making alternative hardware efficiently programmable.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "CLOUD",
-        "chain_tag": "cloud",
-        "score": 7,
-        "title": "Intelligence is Free, Now What? Data Systems for Agents",
-        "summary": "Inference prices have collapsed between 9x and 900x, pushing token costs below $0.10 in some tiers.",
-        "so_what": "Commoditizes raw compute pricing, forcing hyperscalers to compete purely on agentic data infrastructure.",
-        "url": "http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "APPS",
-        "chain_tag": "apps",
-        "score": 7,
-        "title": "Delete the Paper, Beat the Authors: FrontierCS 2",
-        "summary": "Frontier agents successfully rewrite key contributions of published computer science papers better than authors.",
-        "so_what": "Demonstrates autonomous R&D capabilities that will fundamentally disrupt enterprise software engineering.",
-        "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-05",
     "items": [
       {
@@ -364,6 +329,31 @@
         "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
         "summary": "Mapping CUDA optimization knowledge to architecture-native MLX strategies for Apple Silicon.",
         "so_what": "Breaks NVIDIA's developer lock-in by enabling efficient multi-vendor hardware execution.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "summary": "New rigorous benchmark tests AI agents by asking them to recreate missing key contributions in complex computer science research.",
+        "so_what": "Shifts model evaluation from static tests to autonomous R&D execution, accelerating engineering capability loops.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Kernel Expertise Translation",
+        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for heterogeneous hardware.",
+        "so_what": "Reduces NVIDIA lock-in by making advanced kernel expertise portable to Apple Silicon and alternative accelerators.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
