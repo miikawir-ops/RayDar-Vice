@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 8,
-        "title": "FrontierCS 2: Agents Beat Published CS Papers",
-        "summary": "New benchmark shows AI agents can independently solve open-ended computer science tasks better than original human authors.",
-        "so_what": "Frontier labs are crossing from mere test-takers to autonomous contributors, accelerating R&D velocity.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "Adaptive Parallel Reasoning and Inference Cost Collapse",
-        "summary": "Inference costs have plummeted 9x to 900x while adaptive parallel reasoning allows models to dynamically coordinate threads.",
-        "so_what": "Cheap, self-orchestrating reasoning shifts enterprise focus from raw capability to autonomous agent architecture.",
-        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-06",
     "items": [
       {
@@ -354,6 +329,31 @@
         "title": "From CUDA to MLX: Kernel Expertise Translation",
         "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for heterogeneous hardware.",
         "so_what": "Reduces NVIDIA lock-in by making advanced kernel expertise portable to Apple Silicon and alternative accelerators.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Delete the Paper, Beat the Authors: FrontierCS 2",
+        "summary": "New benchmark tests agents by making them recreate deleted core contributions from published computer science papers.",
+        "so_what": "Shifts model evaluation from static exams to real R&D execution, accelerating autonomous science.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "From CUDA to MLX: Kernel Expertise on Apple Silicon",
+        "summary": "Translating legacy CUDA optimization knowledge directly into architecture-native Apple MLX strategies.",
+        "so_what": "Bypasses NVIDIA's monopoly lock-in by making non-CUDA hardware natively viable for heavy workloads.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
