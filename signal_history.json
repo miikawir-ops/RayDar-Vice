@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 8,
-        "title": "LLMs achieve superhuman progress in formal mathematics and theory",
-        "summary": "Frontier models now settle open problems in math and theoretical computer science where verification is reliable.",
-        "so_what": "Shifts model capabilities from pattern matching to genuine automated scientific discovery.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "FrontierCS 2 benchmark tests AI agents on open computer science R&D",
-        "summary": "New benchmark evaluates agents by making them recreate deleted key contributions from published CS research papers.",
-        "so_what": "Raises the bar for developer tools and autonomous engineering agents in enterprise software.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Adaptive Parallel Reasoning for efficient inference scaling",
-        "summary": "Models now dynamically decompose subtasks and spawn concurrent reasoning threads based on the problem.",
-        "so_what": "Reduces inference bottlenecks and redefines how reasoning workloads are structured.",
-        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-07",
     "items": [
       {
@@ -354,6 +319,41 @@
         "title": "From CUDA to MLX: Kernel Expertise on Apple Silicon",
         "summary": "Translating legacy CUDA optimization knowledge directly into architecture-native Apple MLX strategies.",
         "so_what": "Bypasses NVIDIA's monopoly lock-in by making non-CUDA hardware natively viable for heavy workloads.",
+        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Fantastic ML Discoveries and Where to Find Them",
+        "summary": "LLMs achieve superhuman progress in formal fields like math and CS, but stall on empirical machine learning.",
+        "so_what": "Shifts capability boundaries; formal reasoning advances much faster than empirical science.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "Delete the Paper, Beat the Authors: FrontierCS 2",
+        "summary": "A new benchmark tasks agents with recreating missing research code, outperforming human authors on 48 tasks.",
+        "so_what": "Raises the bar for autonomous software engineering evaluation and R&D automation.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 6,
+        "title": "From CUDA to MLX: K-Search Optimization for Apple Silicon",
+        "summary": "Translating CUDA optimization expertise directly into architecture-native MLX strategies for Apple Silicon.",
+        "so_what": "Reduces NVIDIA's monopoly lock-in by easing high-performance migration to alternative hardware.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
       }
