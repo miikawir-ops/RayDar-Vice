@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
-        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Breaks NVIDIA's hardware monopoly by enabling efficient multi-vendor local AI workloads.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference",
-        "summary": "Reasoning models now autonomously decompose tasks, spawn concurrent threads, and coordinate execution.",
-        "so_what": "Dramatically increases inference efficiency and unlocks complex autonomous agent workflows.",
-        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-08",
     "items": [
       {
@@ -356,6 +331,41 @@
         "so_what": "Reduces NVIDIA's monopoly lock-in by easing high-performance migration to alternative hardware.",
         "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
         "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "LLMs achieve superhuman progress in formal math and theoretical CS",
+        "summary": "Large language models now settle open problems in formal domains where verification is reliable.",
+        "so_what": "Shifts foundation model value from general chat to autonomous mathematical and algorithmic discovery.",
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "source": "MIT Technology Review"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 benchmark tests agents on rewriting deleted research code",
+        "summary": "A new benchmark challenges AI agents to independently recreate key contributions of published computer science papers.",
+        "so_what": "Raises the bar for developer tools and autonomous coding agents by measuring true R&D capability.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "Anthropic releases 250+ AI-generated scientific conjectures in biology",
+        "summary": "Claude analyzed genomic data to generate unproven scientific hypotheses on shark genes and autoimmune diseases.",
+        "so_what": "Signals the commercial transition of vertical AI from administrative tasks to autonomous scientific R&D.",
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "source": "MIT Technology Review"
       }
     ]
   }
