@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "FrontierCS 2 Benchmark tests agents on deleting papers and beating authors",
-        "summary": "FrontierCS 2 challenges agents to rewrite deleted paper code and beat the original authors' implementations.",
-        "so_what": "Validates autonomous AI capability in advanced software R&D, accelerating enterprise tech substitution.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "CUDA-to-MLX optimization bridges the gap to Apple Silicon",
-        "summary": "Translating CUDA kernel expertise to architecture-native MLX strategies for Apple Silicon hardware.",
-        "so_what": "Breaks NVIDIA's enterprise lock-in by making diverse hardware targets viable for serious ML workloads.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-09",
     "items": [
       {
@@ -366,6 +341,41 @@
         "so_what": "Signals the commercial transition of vertical AI from administrative tasks to autonomous scientific R&D.",
         "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
         "source": "MIT Technology Review"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "Anthropic releases 250+ AI-generated scientific conjectures for biology",
+        "summary": "Anthropic uses Claude to generate 250+ unproven scientific conjectures from genomic data.",
+        "so_what": "Accelerates vertical AI deployment in life sciences, shifting pharma R&D dynamics.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 benchmark tests AI agents on open-ended CS research tasks",
+        "summary": "FrontierCS 2 evaluates agents on 48 complex computer science research and development tasks.",
+        "so_what": "Raises the bar for developer tooling and autonomous software engineering frameworks.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "GitHub details Copilot Fusion multi-model routing and cost controls",
+        "summary": "GitHub Copilot Day insights reveal how Copilot Fusion selects models and manages expenses.",
+        "so_what": "Optimizes enterprise AI deployment costs and vendor-agnostic workflow integration.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
       }
     ]
   }
