@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "FrontierCS 2: AI Agents Rewrite Papers Better Than Authors",
-        "summary": "FrontierCS 2 benchmark tests AI agents by deleting key paper contributions and requiring better code than human authors.",
-        "so_what": "Proves AI capability to independently conduct complex computer science R&D, accelerating model evolution loops.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
-        "summary": "New translation methods map decades of CUDA optimization directly to architecture-native MLX strategies on Apple hardware.",
-        "so_what": "Erodes NVIDIA's software moat by simplifying high-performance AI deployment across heterogeneous chip architectures.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "APPS",
-        "chain_tag": "apps",
-        "score": 7,
-        "title": "Niantic Spatial Unveils Vega for Real-World 3D Mapping",
-        "summary": "Niantic spinout Vega turns photos and sensor data into high-accuracy 3D world maps rapidly for machine navigation.",
-        "so_what": "Unlocks spatial intelligence infrastructure needed for advanced robotics and autonomous physical deployment at scale.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-10",
     "items": [
       {
@@ -374,6 +339,41 @@
         "title": "GitHub details Copilot Fusion multi-model routing and cost controls",
         "summary": "GitHub Copilot Day insights reveal how Copilot Fusion selects models and manages expenses.",
         "so_what": "Optimizes enterprise AI deployment costs and vendor-agnostic workflow integration.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "Anthropic generates 250+ scientific conjectures via Claude",
+        "summary": "Anthropic released 250+ AI-generated scientific conjectures on shark genes and autoimmune diseases.",
+        "so_what": "Shifts foundation models from passive data analyzers to active autonomous hypothesis generators.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "FrontierCS 2: Benchmarking agents against human CS research",
+        "summary": "FrontierCS 2 tests AI agents by asking them to recreate and improve deleted code from published CS papers.",
+        "so_what": "Redefines evaluation benchmarks around autonomous research capabilities rather than static test sets.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "GitHub Copilot Fusion and multi-model routing",
+        "summary": "GitHub details Copilot Fusion's model routing, fine-tuning, and cost predictability features.",
+        "so_what": "Mainstreams dynamic model orchestration and cost management for enterprise developers.",
         "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
         "source": "The GitHub Blog"
       }
