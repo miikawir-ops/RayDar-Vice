@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
-        "summary": "Translating CUDA optimization strategies to architecture-native MLX for Apple Silicon hardware.",
-        "so_what": "Breaks NVIDIA's monopoly on high-performance kernel tuning, empowering alternative local hardware.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Adaptive Parallel Reasoning for Efficient Inference Scaling",
-        "summary": "Models dynamically spawn and coordinate concurrent reasoning threads based on problem complexity.",
-        "so_what": "Reduces raw token waste while scaling cognitive depth, lowering enterprise cost-per-insight.",
-        "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Intelligence is Free: Inference Pricing Collapse",
-        "summary": "GPT-4-class token costs have plummeted from $30 to under $0.10, driving a 9x to 900x deflation.",
-        "so_what": "Commoditizes base intelligence, shifting enterprise value capture entirely to proprietary data and workflows.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-12",
     "items": [
       {
@@ -384,6 +349,41 @@
         "title": "GitHub Copilot Fusion details multi-model routing and cost controls",
         "summary": "GitHub Copilot Day reveals how enterprise tools handle model selection, fine-tuning, and cost predictability.",
         "so_what": "Matures developer tooling into predictable enterprise-grade multi-model deployments.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "LLMs achieve superhuman progress in mathematics and theoretical CS",
+        "summary": "Frontier models now systematically settle open problems in formal math and theoretical computer science.",
+        "so_what": "Shifts foundation model value from general chat to automated formal scientific discovery.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2: Agents rewrite code to beat original authors",
+        "summary": "New benchmark tests agents by deleting key contributions from research repos and forcing them to outperform authors.",
+        "so_what": "Raises the bar for developer tools and autonomous software engineering evaluation.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "GitHub Copilot Fusion details multi-model routing and cost controls",
+        "summary": "GitHub details how Copilot Fusion dynamically selects models, manages fine-tuning, and keeps enterprise costs predictable.",
+        "so_what": "Standardizes multi-model orchestration and predictable cost management for enterprise deployments.",
         "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
         "source": "The GitHub Blog"
       }
