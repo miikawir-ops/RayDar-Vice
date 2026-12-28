@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: How K-Search Brings Kernel Expertise to Apple Silicon",
-        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Reduces dependency on NVIDIA hardware monopolies by making local silicon genuinely viable for heavy workloads.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-14",
     "items": [
       {
@@ -366,6 +351,41 @@
         "so_what": "Shifts frontier evaluation toward autonomous R&D capabilities, pressuring labs to automate the research process itself.",
         "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
         "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "LLMs achieve superhuman progress in formal verification fields like math and CS",
+        "summary": "Large language models now settle open problems in mathematics and theoretical computer science.",
+        "so_what": "Shifts model utility toward autonomous automated research in formal domains.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 tests agents by deleting paper contributions and rewriting code",
+        "summary": "A new benchmark evaluates agents on 48 open-ended R&D tasks by outperforming original authors.",
+        "so_what": "Raises the bar for developer tools and autonomous engineering agent evaluation.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 6,
+        "title": "GitHub Copilot Fusion details multi-model routing and predictable AI costs",
+        "summary": "GitHub Copilot Day highlighted intelligent model selection, fine-tuned code reviews, and automation.",
+        "so_what": "Accelerates enterprise adoption of flexible multi-model developer environments.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
       }
     ]
   }
