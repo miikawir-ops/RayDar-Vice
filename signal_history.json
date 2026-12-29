@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
-        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Breaks NVIDIA's software monopoly by making specialized silicon viable for advanced AI workloads.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-16",
     "items": [
       {
@@ -388,5 +373,9 @@
         "source": "The GitHub Blog"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "items": []
   }
 ]
