@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "items": [
-      {
-        "chain_layer": "APPS",
-        "chain_tag": "apps",
-        "score": 7,
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "summary": "Startups are monetizing AI physician clones for pharmaceutical market research, bypassing human bottlenecks.",
-        "so_what": "Creates a high-value vertical data-extraction layer that transforms enterprise market research spending.",
-        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-        "source": "MIT Technology Review"
-      }
-    ]
-  },
-  {
     "date": "2026-12-17",
     "items": [
       {
@@ -377,5 +362,30 @@
   {
     "date": "2026-12-29",
     "items": []
+  },
+  {
+    "date": "2026-12-30",
+    "items": [
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "GitHub Copilot Fusion model routing",
+        "summary": "GitHub Copilot Fusion introduces automated model selection and cost-predictable multi-model fine-tuning for developers.",
+        "so_what": "Shifts developer tooling toward intelligent model orchestration and predictable enterprise inference spending.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
+      },
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "FrontierCS 2 autonomous research benchmark",
+        "summary": "FrontierCS 2 evaluates agents by tasking them to independently reproduce and surpass published computer science research.",
+        "so_what": "Raises the bar for autonomous agent evaluation from simple coding to end-to-end scientific research contribution.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
   }
 ]
