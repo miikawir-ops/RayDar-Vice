@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "items": [
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Translating Kernel Expertise to Apple Silicon",
-        "summary": "Mapping CUDA optimization knowledge to architecture-native MLX strategies for Apple Silicon.",
-        "so_what": "Breaks NVIDIA's developer lock-in by enabling efficient multi-vendor hardware execution.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-19",
     "items": [
       {
@@ -385,6 +370,31 @@
         "so_what": "Optimizes enterprise developer workflows and multi-model infrastructure spend.",
         "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
         "source": "The GitHub Blog"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 7,
+        "title": "LLMs achieve superhuman progress in formal verification fields",
+        "summary": "Frontier models now settle open problems in mathematics and theoretical computer science.",
+        "so_what": "Shifts foundation model utility from heuristic text generation to rigorous formal research automation.",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "source": "MIT Technology Review"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 benchmark tests agents on deleted research code",
+        "summary": "Agents must rewrite core contributions of published computer science papers to outperform authors.",
+        "so_what": "Establishes a rigorous new evaluation standard for autonomous software engineering agents.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
       }
     ]
   }
