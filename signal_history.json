@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "items": [
-      {
-        "chain_layer": "MODELS",
-        "chain_tag": "models",
-        "score": 7,
-        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-        "summary": "New rigorous benchmark tests AI agents by asking them to recreate missing key contributions in complex computer science research.",
-        "so_what": "Shifts model evaluation from static tests to autonomous R&D execution, accelerating engineering capability loops.",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      },
-      {
-        "chain_layer": "TOOLS",
-        "chain_tag": "tools",
-        "score": 7,
-        "title": "From CUDA to MLX: Kernel Expertise Translation",
-        "summary": "Translating CUDA optimization knowledge into architecture-native MLX strategies for heterogeneous hardware.",
-        "so_what": "Reduces NVIDIA lock-in by making advanced kernel expertise portable to Apple Silicon and alternative accelerators.",
-        "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-        "source": "The Berkeley Artificial Intelligence Res"
-      }
-    ]
-  },
-  {
     "date": "2026-12-20",
     "items": [
       {
@@ -395,6 +370,41 @@
         "so_what": "Establishes a rigorous new evaluation standard for autonomous software engineering agents.",
         "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
         "source": "The Berkeley Artificial Intelligence Res"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "items": [
+      {
+        "chain_layer": "MODELS",
+        "chain_tag": "models",
+        "score": 8,
+        "title": "LLMs achieve superhuman progress in formal verification fields",
+        "summary": "Large language models now reliably settle open problems in mathematics and theoretical computer science.",
+        "so_what": "Shifts foundation capability frontiers from empirical correlation to verifiable symbolic reasoning.",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "source": "MIT Technology Review"
+      },
+      {
+        "chain_layer": "TOOLS",
+        "chain_tag": "tools",
+        "score": 7,
+        "title": "FrontierCS 2 benchmark tests autonomous agent R&D tasks",
+        "summary": "New benchmark measures agents against published CS papers by requiring them to recreate missing key contributions.",
+        "so_what": "Raises the bar for developer tools and autonomous coding agents targeting complex engineering tasks.",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+        "source": "The Berkeley Artificial Intelligence Res"
+      },
+      {
+        "chain_layer": "APPS",
+        "chain_tag": "apps",
+        "score": 7,
+        "title": "GitHub Copilot Fusion introduces multi-model routing",
+        "summary": "GitHub details model selection mechanics, cost management, and automated code review fine-tuning at Copilot Day.",
+        "so_what": "Directly impacts enterprise software development efficiency and multi-model deployment economics.",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "The GitHub Blog"
       }
     ]
   }
